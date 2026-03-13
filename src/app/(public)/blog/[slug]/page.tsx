@@ -38,14 +38,14 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     keywords: seo.keywords || post.tags || [],
     robots: seo.noIndex ? 'noindex, nofollow' : 'index, follow',
     alternates: {
-      canonical: seo.canonicalUrl || `https://coreblock.in/blog/${post.slug}`,
+      canonical: seo.canonicalUrl || `https://loah.in/blog/${post.slug}`,
     },
     openGraph: {
       title,
       description,
       type: 'article',
       publishedTime: new Date(post.publishedAt || post.createdAt).toISOString(),
-      authors: [post.author || 'Hanish Jyosyabhatla'],
+      authors: [post.author || 'Sumukhi kalimireddy'],
       images: ogImage ? [{ url: ogImage }] : undefined,
     },
     twitter: {
@@ -76,12 +76,12 @@ export default async function BlogDetailPage({ params }: { params: { slug: strin
       "author": {
         "@type": "Person",
         "name": post.author,
-        "url": "https://coreblock.in"
+        "url": "https://loah.in"
       },
       "description": post.excerpt,
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": `https://coreblock.in/blog/${post.slug}`
+        "@id": `https://loah.in/blog/${post.slug}`
       }
     };
 

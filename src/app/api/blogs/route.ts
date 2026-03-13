@@ -159,7 +159,7 @@ export async function POST(request: NextRequest) {
       excerpt: body.excerpt || '',
       content: body.content || '',
       coverImage: body.coverImage || '',
-      author: body.author || 'CoreBlock',
+      author: body.author || 'Loah',
       category: body.category || 'Uncategorized',
       tags: body.tags || [],
       status: body.status || 'draft',

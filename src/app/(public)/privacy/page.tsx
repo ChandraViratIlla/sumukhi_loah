@@ -1,13 +1,13 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | CoreBlock',
-  description: 'Read the CoreBlock Privacy Policy. Learn how we collect, use, store, and protect your personal data and respect your privacy rights.',
+  title: 'Privacy Policy | Loah',
+  description: 'Read the Loah Privacy Policy. Learn how we collect, use, store, and protect your personal data and respect your privacy rights.',
   openGraph: {
-    title: 'Privacy Policy | CoreBlock',
-    description: 'Read the CoreBlock Privacy Policy. Learn how we collect, use, store, and protect your personal data and respect your privacy rights.',
-    url: 'https://coreblock.in/privacy',
-    siteName: 'CoreBlock',
+    title: 'Privacy Policy | Loah',
+    description: 'Read the Loah Privacy Policy. Learn how we collect, use, store, and protect your personal data and respect your privacy rights.',
+    url: 'https://loah.in/privacy',
+    siteName: 'Loah',
     type: 'website',
   },
 };
@@ -23,7 +23,7 @@ export default function PrivacyPolicyPage() {
         <section>
           <h2 className="text-2xl font-semibold text-zinc-900 mb-4">1. Introduction</h2>
           <p className="leading-relaxed">
-            Welcome to CoreBlock. We respect your privacy and are committed to protecting your personal data. 
+            Welcome to Loah. We respect your privacy and are committed to protecting your personal data. 
             This privacy policy will inform you as to how we look after your personal data when you visit our 
             website and tell you about your privacy rights and how the law protects you.
           </p>

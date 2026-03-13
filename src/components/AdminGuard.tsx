@@ -3,7 +3,7 @@
 import { useAuth } from '@/components/AuthContext';
 import { useState } from 'react';
 
-const ADMIN_EMAIL = 'admincoreblocksurya@ikyk.com';
+const ADMIN_EMAIL = 'adminloahsurya@ikyk.com';
 
 export function AdminGuard({ children }: { children: React.ReactNode }) {
     const { user, loading, signInWithEmail, signInWithGoogle, logout } = useAuth();
@@ -61,7 +61,7 @@ export function AdminGuard({ children }: { children: React.ReactNode }) {
                             <span className="text-white font-black text-xl">C</span>
                         </div>
                         <h2 className="text-2xl font-bold text-zinc-950 tracking-tight">Admin Portal</h2>
-                        <p className="text-sm text-zinc-500 mt-2">Sign in to manage CoreBlock.</p>
+                        <p className="text-sm text-zinc-500 mt-2">Sign in to manage Loah.</p>
                     </div>
 
                     {error && (

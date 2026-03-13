@@ -33,7 +33,7 @@ export default function EditBlogPage() {
     slug: '',
     excerpt: '',
     coverImage: '',
-    author: 'CoreBlock',
+    author: 'Loah',
     category: 'Technology',
     tags: [],
     status: 'draft',
@@ -428,7 +428,7 @@ export default function EditBlogPage() {
               <h3 className="text-sm font-semibold text-zinc-700 mb-3">Search Preview</h3>
               <div className="bg-white rounded-lg p-4 border border-slate-200">
                 <p className="text-blue-700 text-lg font-medium truncate">{formData.seo.metaTitle || formData.title || 'Page Title'}</p>
-                <p className="text-green-700 text-sm truncate mt-0.5">coreblock.com/blog/{formData.slug || 'post-url'}</p>
+                <p className="text-green-700 text-sm truncate mt-0.5">loah.com/blog/{formData.slug || 'post-url'}</p>
                 <p className="text-slate-600 text-sm mt-1 line-clamp-2">{formData.seo.metaDescription || formData.excerpt || 'Meta description...'}</p>
               </div>
             </div>

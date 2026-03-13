@@ -7,11 +7,11 @@ import type { BlogPost } from '@/types/blog';
 export const revalidate = 60; // Revalidate page every 60 seconds
 
 export const metadata: Metadata = {
-  title: "CoreBlock — Writing about Code, Design, and AI",
-  description: "An open journal by Hanish Jyosyabhatla exploring software engineering, AI, and digital craftsmanship in his own words.",
+  title: "Loah — Writing about Code, Design, and AI",
+  description: "An open journal by Sumukhi kalimireddy exploring software engineering, AI, and digital craftsmanship in his own words.",
   openGraph: {
-    title: "CoreBlock — AI & Tech Journal by Hanish Jyosyabhatla",
-    description: "Insights into AI, Agents, and modern development by Hanish Jyosyabhatla.",
+    title: "Loah — AI & Tech Journal by Sumukhi kalimireddy",
+    description: "Insights into AI, Agents, and modern development by Sumukhi kalimireddy.",
   }
 };
 

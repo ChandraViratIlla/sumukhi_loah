@@ -311,7 +311,7 @@ export default function BlogDetailContent({ initialPost }: BlogDetailContentProp
                 isOpen={showLoginModal}
                 onClose={() => setShowLoginModal(false)}
                 title="Sign in to Like"
-                subtitle="Join CoreBlock to save and like your favorite articles."
+                subtitle="Join Loah to save and like your favorite articles."
             />
         </div>
     );

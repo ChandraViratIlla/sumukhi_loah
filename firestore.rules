@@ -5,7 +5,7 @@ service cloud.firestore {
     
     // Admin check helper
     function isAdmin() {
-      return request.auth != null && request.auth.token.email == 'admincoreblocksurya@ikyk.com';
+      return request.auth != null && request.auth.token.email == 'adminloahsurya@ikyk.com';
     }
 
     // Blogs collection

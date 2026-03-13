@@ -4,16 +4,16 @@ import "../package/index.css";
 import { AuthProvider } from "@/components/AuthContext";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://coreblock.in'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://loah.in'),
   title: {
-    default: "CoreBlock — AI, Agents & Tech by Hanish Jyosyabhatla",
-    template: "%s | CoreBlock",
+    default: "Loah — AI, Agents & Tech by Sumukhi kalimireddy",
+    template: "%s | Loah",
   },
-  description: "CoreBlock is a platform that posts about AI, agents, AI/ML, tech content, web development, and all other stuff in the own words and experiences of Hanish Jyosyabhatla.",
+  description: "Loah is a platform that posts about AI, agents, AI/ML, tech content, web development, and all other stuff in the own words and experiences of Sumukhi kalimireddy.",
   keywords: [
-    "Hanish Jyosyabhatla",
+    "Sumukhi kalimireddy",
     "Hanish",
-    "CoreBlock",
+    "Loah",
     "AI",
     "AI Agents",
     "AIML",
@@ -21,30 +21,30 @@ export const metadata: Metadata = {
     "Web Development",
     "Software Engineering",
     "Software Development",
-    "Hanish Jyosyabhatla Blog"
+    "Sumukhi kalimireddy Blog"
   ],
-  authors: [{ name: "Hanish Jyosyabhatla", url: "https://coreblock.in" }],
-  creator: "Hanish Jyosyabhatla",
-  publisher: "Hanish Jyosyabhatla",
+  authors: [{ name: "Sumukhi kalimireddy", url: "https://loah.in" }],
+  creator: "Sumukhi kalimireddy",
+  publisher: "Sumukhi kalimireddy",
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "CoreBlock",
-    title: "CoreBlock — AI, Agents & Tech by Hanish Jyosyabhatla",
-    description: "Personal experiences and insights into AI, Agents, and modern web technologies by Hanish Jyosyabhatla.",
+    siteName: "Loah",
+    title: "Loah — AI, Agents & Tech by Sumukhi kalimireddy",
+    description: "Personal experiences and insights into AI, Agents, and modern web technologies by Sumukhi kalimireddy.",
     images: [
       {
         url: "/og-image.png", // Ensure this exists or fallback to a default
         width: 1200,
         height: 630,
-        alt: "CoreBlock — Hanish Jyosyabhatla",
+        alt: "Loah — Sumukhi kalimireddy",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "CoreBlock — AI, Agents & Tech by Hanish Jyosyabhatla",
-    description: "Insights into AI and the future of tech by Hanish Jyosyabhatla.",
+    title: "Loah — AI, Agents & Tech by Sumukhi kalimireddy",
+    description: "Insights into AI and the future of tech by Sumukhi kalimireddy.",
     creator: "@hanish_963", // Replace with actual handle if available
   },
   robots: {
@@ -63,10 +63,10 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "Hanish Jyosyabhatla",
-  "url": "https://coreblock.in",
+  "name": "Sumukhi kalimireddy",
+  "url": "https://loah.in",
   "jobTitle": "Software Developer & Tech Writer",
-  "description": "Developer and creator of CoreBlock, writing about AI, agents, and web development.",
+  "description": "Developer and creator of Loah, writing about AI, agents, and web development.",
   "sameAs": [
     // Add social links here if known, e.g. linkedin, github, twitter
     "https://github.com/hanish-j",

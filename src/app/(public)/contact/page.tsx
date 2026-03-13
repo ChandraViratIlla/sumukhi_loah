@@ -1,13 +1,13 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Contact Us | CoreBlock',
-  description: 'Get in touch with the CoreBlock team for support or business inquiries. We are here to help.',
+  title: 'Contact Us | Loah',
+  description: 'Get in touch with the Loah team for support or business inquiries. We are here to help.',
   openGraph: {
-    title: 'Contact Us | CoreBlock',
-    description: 'Get in touch with the CoreBlock team for support or business inquiries. We are here to help.',
-    url: 'https://coreblock.in/contact',
-    siteName: 'CoreBlock',
+    title: 'Contact Us | Loah',
+    description: 'Get in touch with the Loah team for support or business inquiries. We are here to help.',
+    url: 'https://loah.in/contact',
+    siteName: 'Loah',
     type: 'website',
   },
 };
@@ -29,8 +29,8 @@ export default function ContactPage() {
             <div className="space-y-4">
               <div>
                 <p className="text-sm font-medium text-zinc-900 mb-1">Email</p>
-                <a href="mailto:support.coreblock@gmail.com" className="text-zinc-600 hover:text-zinc-950 transition-colors">
-                  support.coreblock@gmail.com
+                <a href="mailto:support.loah@gmail.com" className="text-zinc-600 hover:text-zinc-950 transition-colors">
+                  support.loah@gmail.com
                 </a>
               </div>
               <div>
@@ -45,7 +45,7 @@ export default function ContactPage() {
           <div className="pt-8 mt-8 border-t border-zinc-200">
             <p className="text-sm">
               We aim to respond to all inquiries within 24-48 business hours. Thank you for your patience 
-              and for being a part of the CoreBlock community.
+              and for being a part of the Loah community.
             </p>
           </div>
         </div>

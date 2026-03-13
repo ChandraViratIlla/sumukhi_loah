@@ -180,7 +180,7 @@ export default function AdminEditor({
   onChange: (content: string) => void;
 }) {
   const initialConfig = {
-    namespace: 'CoreBlockAdmin',
+    namespace: 'LoahAdmin',
     nodes: [...PlaygroundNodes],
     editable: true,
     onError: (error: Error) => {

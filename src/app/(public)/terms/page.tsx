@@ -1,13 +1,13 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Terms and Conditions | CoreBlock',
-  description: 'Read the Terms and Conditions for using CoreBlock. Information regarding intellectual property, user content rules, and platform agreements.',
+  title: 'Terms and Conditions | Loah',
+  description: 'Read the Terms and Conditions for using Loah. Information regarding intellectual property, user content rules, and platform agreements.',
   openGraph: {
-    title: 'Terms and Conditions | CoreBlock',
-    description: 'Read the Terms and Conditions for using CoreBlock. Information regarding intellectual property, user content rules, and platform agreements.',
-    url: 'https://coreblock.in/terms',
-    siteName: 'CoreBlock',
+    title: 'Terms and Conditions | Loah',
+    description: 'Read the Terms and Conditions for using Loah. Information regarding intellectual property, user content rules, and platform agreements.',
+    url: 'https://loah.in/terms',
+    siteName: 'Loah',
     type: 'website',
   },
 };
@@ -23,7 +23,7 @@ export default function TermsPage() {
         <section>
           <h2 className="text-2xl font-semibold text-zinc-900 mb-4">1. Agreement to Terms</h2>
           <p className="leading-relaxed">
-            By accessing or using CoreBlock, you agree to be bound by these Terms and Conditions. 
+            By accessing or using Loah, you agree to be bound by these Terms and Conditions. 
             If you disagree with any part of the terms, then you may not access the service.
           </p>
         </section>
@@ -32,8 +32,8 @@ export default function TermsPage() {
           <h2 className="text-2xl font-semibold text-zinc-900 mb-4">2. Intellectual Property</h2>
           <p className="leading-relaxed">
             The Service and its original content, features, and functionality are and will remain the exclusive 
-            property of CoreBlock and its licensors. Our trademarks and trade dress may not be used in connection 
-            with any product or service without the prior written consent of CoreBlock.
+            property of Loah and its licensors. Our trademarks and trade dress may not be used in connection 
+            with any product or service without the prior written consent of Loah.
           </p>
         </section>
 

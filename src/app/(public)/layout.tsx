@@ -23,7 +23,7 @@ function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
-            <img src="/logo.png" alt="CoreBlock" className="h-8 w-auto transition-transform group-hover:scale-105" />
+            <img src="/logo.png" alt="Loah" className="h-8 w-auto transition-transform group-hover:scale-105" />
           </Link>
 
           <div className="hidden md:flex items-center gap-6">
@@ -158,7 +158,7 @@ function Footer() {
                 <span className="text-white font-bold text-xs">C</span>
               </div>
               <span className="text-lg font-semibold text-zinc-950 tracking-tight">
-                CoreBlock
+                Loah
               </span>
             </Link>
             <p className="text-zinc-500 text-sm leading-relaxed max-w-sm">
@@ -190,7 +190,7 @@ function Footer() {
 
         <div className="border-t border-zinc-200/50 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-zinc-400 text-sm">
-            © {new Date().getFullYear()} CoreBlock. All rights reserved.
+            © {new Date().getFullYear()} Loah. All rights reserved.
           </p>
           <div className="flex items-center gap-2">
             <div className="w-2 h-2 rounded-full bg-emerald-500" />

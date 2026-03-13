@@ -361,7 +361,7 @@ export default function PollComponent({
           )}
         </div>
       </div>
-      <LoginModal isOpen={isLoginModalOpen} onClose={() => setIsLoginModalOpen(false)} title="Sign in to Vote" subtitle="Join the CoreBlock community to participate in community polls." />
+      <LoginModal isOpen={isLoginModalOpen} onClose={() => setIsLoginModalOpen(false)} title="Sign in to Vote" subtitle="Join the Loah community to participate in community polls." />
     </div>
   );
 }
